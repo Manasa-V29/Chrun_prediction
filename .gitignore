@@ -1,0 +1,16 @@
+# Python virtual environment
+venv/
+
+# Log files
+*.log
+
+# Checkpoints, experiments
+experiments.ipynb
+*.ckpt
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
